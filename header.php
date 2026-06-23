@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * header.php — Zaglavlje stranice
  *
@@ -43,7 +43,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 ?>

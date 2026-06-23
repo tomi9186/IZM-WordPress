@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * page.php — Predložak za statičke stranice
  *
@@ -28,7 +28,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

@@ -1,10 +1,10 @@
-<?php
+﻿<?php
 /**
  * Jetpack Compatibility File
  *
  * @link https://jetpack.com/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 /**

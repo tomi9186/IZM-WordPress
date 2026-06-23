@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * search.php — Predložak za rezultate pretrage
  *
@@ -32,7 +32,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/#search-result
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

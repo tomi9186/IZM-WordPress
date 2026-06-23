@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * 404.php — Predložak za stranicu koja ne postoji
  *
@@ -27,7 +27,7 @@
  *
  * @link https://codex.wordpress.org/Creating_an_Error_404_Page
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

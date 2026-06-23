@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * functions.php — Glavna konfiguracija teme
  *
@@ -19,7 +19,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/theme-functions/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 if ( ! defined( '_S_VERSION' ) ) {
@@ -38,7 +38,7 @@ function izm_setup() {
 	/*
 		* Make theme available for translation.
 		* Translations can be filed in the /languages/ directory.
-		* If you're building a theme based on IZM 2024, use a find and replace
+		* If you're building a theme based on IZM 2026, use a find and replace
 		* to change 'izm' to the name of your theme in all the template files.
 		*/
 	load_theme_textdomain( 'izm', get_template_directory() . '/languages' );

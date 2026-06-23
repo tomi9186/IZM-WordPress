@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * index.php — Glavni (zadani) predložak teme
  *
@@ -34,7 +34,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * sidebar.php — Bočna traka (sidebar)
  *
@@ -30,7 +30,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 if ( ! is_active_sidebar( 'sidebar-1' ) ) {

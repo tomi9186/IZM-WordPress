@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * template-parts/content-search.php — Predložak za rezultat pretrage
  *
@@ -40,7 +40,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 izm_prikazi_info_predloska(

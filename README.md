@@ -1,4 +1,4 @@
-# Struktura WordPress teme — IZM 2024
+﻿# Struktura WordPress teme — IZM 2026
 
 Vodič za studente: objašnjenje bitnih datoteka u temi, njihova uloga, gdje se prikazuju, što treba uređivati i korisni savjeti za izradu vlastite WordPress teme.
 
@@ -220,7 +220,7 @@ get_footer();    // učitava footer.php
 **Primjeri URL-a:**
 - `vase-stranice.com/category/novosti/`
 - `vase-stranice.com/tag/tehnologija/`
-- `vase-stranice.com/2024/06/`
+- `vase-stranice.com/2026/06/`
 
 ---
 
@@ -627,7 +627,7 @@ Ponekad trebate poseban izgled za **jednu** stranicu (npr. Kontakt s mapom i obr
  *
  * Template Name: Kontakt
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();
@@ -691,7 +691,7 @@ Idite na **Postavke → Čitanje**:
 /**
  * Predložak za početnu stranicu
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();
@@ -971,4 +971,4 @@ endif;
 
 ---
 
-*Tema: IZM 2024 — predložak za učenje WordPress razvoja teme.*
+*Tema: IZM 2026 — predložak za učenje WordPress razvoja teme.*

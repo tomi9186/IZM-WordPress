@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 /**
- * IZM 2024 Theme Customizer
+ * IZM 2026 Theme Customizer
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 /**

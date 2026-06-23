@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * comments.php — Područje komentara
  *
@@ -37,7 +37,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 if ( post_password_required() ) {

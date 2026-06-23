@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * single.php — Predložak za pojedinačni članak
  *
@@ -26,7 +26,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/#single-post
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

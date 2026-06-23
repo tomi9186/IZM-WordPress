@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * footer.php — Podnožje stranice
  *
@@ -29,7 +29,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-files/#template-partials
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 izm_prikazi_info_predloska(

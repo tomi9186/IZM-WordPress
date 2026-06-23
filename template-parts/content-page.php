@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * template-parts/content-page.php — Predložak za statičku stranicu
  *
@@ -47,7 +47,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 izm_prikazi_info_predloska(

@@ -1,8 +1,8 @@
-<?php
+﻿<?php
 /**
  * Functions which enhance the theme by hooking into WordPress
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 /**

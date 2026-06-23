@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * archive.php — Predložak za arhive
  *
@@ -9,7 +9,7 @@
  * KADA SE KORISTI:
  * - Stranica kategorije (npr. /category/novosti/)
  * - Stranica oznake (npr. /tag/tehnologija/)
- * - Arhiva po datumu (npr. /2024/06/)
+ * - Arhiva po datumu (npr. /2026/06/)
  * - Arhiva autora
  *
  * ŠTO UREĐIVATI:
@@ -32,7 +32,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 get_header();

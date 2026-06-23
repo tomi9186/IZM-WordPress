@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * Sample implementation of the Custom Header feature
  *
@@ -8,7 +8,7 @@
  *
  * @link https://developer.wordpress.org/themes/functionality/custom-headers/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 /**

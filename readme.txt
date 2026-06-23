@@ -1,4 +1,4 @@
-=== IZM 2024 ===
+﻿=== IZM 2026 ===
 
 Contributors: automattic
 Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
@@ -10,7 +10,7 @@ Stable tag: 1.0.0
 License: GNU General Public License v2 or later
 License URI: LICENSE
 
-A starter theme called IZM 2024.
+A starter theme called IZM 2026.
 
 == Description ==
 
@@ -26,7 +26,7 @@ Opis teme :)
 
 = Does this theme support any plugins? =
 
-IZM 2024 includes support for WooCommerce and for Infinite Scroll in Jetpack.
+IZM 2026 includes support for WooCommerce and for Infinite Scroll in Jetpack.
 
 == Changelog ==
 

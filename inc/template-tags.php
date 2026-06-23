@@ -1,10 +1,10 @@
-<?php
+﻿<?php
 /**
  * Custom template tags for this theme
  *
  * Eventually, some of the functionality here could be replaced by core features.
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 if ( ! function_exists( 'izm_posted_on' ) ) :

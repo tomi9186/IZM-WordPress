@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * template-parts/content-loop.php — Predložak za članak u arhivi
  *
@@ -50,7 +50,7 @@
  *
  * @link https://developer.wordpress.org/themes/basics/template-hierarchy/
  *
- * @package IZM_2024
+ * @package IZM_2026
  */
 
 izm_prikazi_info_predloska(
