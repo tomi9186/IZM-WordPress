@@ -1,0 +1,34 @@
+/*!
+Theme Name: IZM 2024
+Theme URI: http://underscores.me/
+Author: Ime i prezime
+Author URI: http://Poveznica%20na%20web
+Description: Opis teme :)
+Version: 1.0.0
+Tested up to: 5.4
+Requires PHP: 5.6
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: izm
+*/
+
+/* ==========================================================================
+   Informativni banner za studente — prikazuje koji je predložak aktivan
+   ========================================================================== */
+
+izm-predlozak-info {
+	margin: 1rem 0;
+	border-left: 4px solid #0d6efd;
+}
+
+izm-predlozak-info code {
+	font-size: 0.95em;
+	background-color: rgba(0, 0, 0, 0.06);
+	padding: 0.15em 0.4em;
+	border-radius: 0.25rem;
+}
+
+izm-predlozak-opis {
+	font-size: 0.95em;
+}
+
